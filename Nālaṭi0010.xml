@@ -1,16 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml"?>
-<?xml-stylesheet type="text/xsl" href="edition.xsl" ?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
-  <script src="./lib/js/xslt-polyfill.min.js" xmlns="http://www.w3.org/1999/xhtml"></script>
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml"?><?xml-stylesheet type="text/xsl" href="edition.xsl" ?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <script xmlns="http://www.w3.org/1999/xhtml" src="./lib/js/xslt-polyfill.min.js"></script>
   <teiHeader>
     <fileDesc>
       <titleStmt>
         <title>
             <title xml:lang="ta">Nālaṭiyār</title> <num>10</num>.
-            <persName xml:lang="ta"></persName>
+            <persName xml:lang="ta"/>
         </title>     
-        <editor role="translator" xml:lang="en"></editor>
+        <editor role="translator" xml:lang="en"/>
       </titleStmt>
       <publicationStmt><p/></publicationStmt>
       <sourceDesc>
@@ -18,7 +15,7 @@
           <msIdentifier>
           </msIdentifier>
            <msContents>
-            <summary><p></p>
+            <summary><p/>
             </summary>
           </msContents>    
         </msDesc>
@@ -41,7 +38,8 @@
     </div>
   </body>
 </text>
-<standOff type="wordsplit" corresp="#Nālaṭi0010"><interp type="alignment" select="0">5M2G7M2G16M2G17MG20MG34MG14M,122M</interp>
+<standOff type="wordsplit" corresp="#Nālaṭi0010">
+<interp type="alignment" select="0">5M2G7M2G16M2G17MG20MG34MG14M,122M</interp>
 <entry>
 <form>uṭāat<c type="elided">u</c>-um</form>
 <def>wear not</def>
@@ -99,17 +97,10 @@
 </gramGrp>
 </entry>
 <entry>
-<form>nal</form>
-<def>good</def>
-<gramGrp>
-  <gram type="role">adjective</gram>
-</gramGrp>
-</entry>
-<entry>
-<form><c type="geminated">l</c>aṟam-um</form>
-<def>virtuous duty</def>
-<form type="simple">aṟam</form>
-<form type="sandhi"><c type="geminated">l</c>aṟam</form>
+<form>nal <c type="geminated">l</c>aṟam-um</form>
+<def>beneficence</def>
+<form type="simple">nal aṟam</form>
+<form type="sandhi">nal<c type="geminated">l</c>aṟam</form>
 <gramGrp>
   <gram type="role">noun</gram>
 </gramGrp>
@@ -146,6 +137,7 @@
 <gramGrp>
   <gram type="role">participial noun</gram>
   <gram type="role">perfective aspect</gram>
+  <gram type="role">plural</gram>
   <gram type="role">third person</gram>
 </gramGrp>
 </entry>
@@ -174,7 +166,7 @@
 </entry>
 <entry>
 <form>malai nāṭa</form>
-<def>O king of hill region!</def>
+<def>O King of hilly region!</def>
 <form type="sandhi">malaināṭa</form>
 <gramGrp>
   <gram type="role">vocative</gram>
@@ -209,5 +201,6 @@
 <gramGrp>
   <gram type="role">noun</gram>
 </gramGrp>
-</entry></standOff>
+</entry>
+</standOff>
 </TEI>
